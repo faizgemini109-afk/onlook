@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "next build",
-    "dev": "next dev --turbo",
-    "start": "next start",
+    "build": "node init && next build",
+    "dev": "node init && next dev --turbo",
+    "start": "node init && next start",
     "postinstall": "fumadocs-mdx",
     "postbuild": "next-sitemap",
     "typecheck": "tsc --noEmit",
